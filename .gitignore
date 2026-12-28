@@ -1,0 +1,19 @@
+# Private settings (copy .env.example to .env)
+.env
+
+# Dataset and generated patches: download from Zenodo, see Readme.md
+data/
+*.zip
+
+# Trained models and raw scores: recreate with model/train.py
+*.pt
+*.npz
+*.npy
+
+# Local tools and environments
+.venv/
+.claude/
+.github/modernize/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

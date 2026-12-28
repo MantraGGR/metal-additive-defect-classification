@@ -1,0 +1,31 @@
+device: mps, 123208 patches, 10.2% defect
+
+held-out build SI383820211201123521: train 64455, validation 11758, test 46995 (904 defect)
+  epoch 1: loss 0.0993  validation PR-AUC 0.9704  (69s)
+  epoch 2: loss 0.0350  validation PR-AUC 0.9908  (68s)
+  epoch 3: loss 0.0277  validation PR-AUC 0.9922  (67s)
+  epoch 4: loss 0.0231  validation PR-AUC 0.9926  (66s)
+  validation pr_auc 0.993  roc_auc 0.999  precision 0.966  recall 0.963  false_alarm_rate 0.006  defect_share 0.144
+  cnn        pr_auc 0.418  roc_auc 0.956  precision 0.858  recall 0.121  false_alarm_rate 0.000  defect_share 0.019
+  brightness pr_auc 0.203  roc_auc 0.822  precision 0.061  recall 0.802  false_alarm_rate 0.244  defect_share 0.019
+  position   pr_auc 0.027  roc_auc 0.605  precision 0.012  recall 0.204  false_alarm_rate 0.337  defect_share 0.019
+
+held-out build SI383820240226095904: train 93086, validation 17415, test 12707 (533 defect)
+  epoch 1: loss 0.1044  validation PR-AUC 0.9848  (80s)
+  epoch 2: loss 0.0459  validation PR-AUC 0.9875  (80s)
+  epoch 3: loss 0.0391  validation PR-AUC 0.9892  (95s)
+  epoch 4: loss 0.0336  validation PR-AUC 0.9890  (81s)
+  validation pr_auc 0.989  roc_auc 0.999  precision 0.940  recall 0.963  false_alarm_rate 0.007  defect_share 0.101
+  cnn        pr_auc 0.907  roc_auc 0.988  precision 0.893  recall 0.829  false_alarm_rate 0.004  defect_share 0.042
+  brightness pr_auc 0.324  roc_auc 0.919  precision 0.113  recall 0.957  false_alarm_rate 0.327  defect_share 0.042
+  position   pr_auc 0.078  roc_auc 0.649  precision 0.063  recall 0.529  false_alarm_rate 0.342  defect_share 0.042
+
+held-out build SI383820240318120348: train 51183, validation 8519, test 63506 (11089 defect)
+  epoch 1: loss 0.3018  validation PR-AUC 0.6471  (13s)
+  epoch 2: loss 0.1033  validation PR-AUC 0.6524  (13s)
+  epoch 3: loss 0.0833  validation PR-AUC 0.6155  (13s)
+  epoch 4: loss 0.0677  validation PR-AUC 0.6620  (13s)
+  validation pr_auc 0.662  roc_auc 0.995  precision 0.548  recall 0.892  false_alarm_rate 0.009  defect_share 0.012
+  cnn        pr_auc 0.976  roc_auc 0.996  precision 0.970  recall 0.766  false_alarm_rate 0.005  defect_share 0.175
+  brightness pr_auc 0.422  roc_auc 0.805  precision 0.540  recall 0.237  false_alarm_rate 0.043  defect_share 0.175
+  position   pr_auc 0.256  roc_auc 0.689  precision 0.000  recall 0.000  false_alarm_rate 0.052  defect_share 0.175
