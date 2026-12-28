@@ -3,12 +3,21 @@
 Our objective is to classify real 3D printing inspection images as defective or non-defective
 
 ```
-pip install numpy pandas matplotlib scikit-learn pillow jupyter
+pip install numpy pandas matplotlib scikit-learn pillow jupyter torch torchvision python-dotenv
+```
+
+To run the model, download "Original Images and Manual Labels.zip" from the link below and unzip it. Then copy `.env.example` to `.env`, set `IMG_PATH` to the unzipped folder, and run:
+
+```
+python pre-process/make_patches.py
+python model/train.py
 ```
 
 # Data Set
 Data Set Link to the original Folder: https://zenodo.org/records/14996806?utm_source=chatgpt.com&preview_file=Croped+Defects+and+Classification.zip
 I used the top one "Croped Defects and Classification.zip" I think its supposed to be "cropped" but whatever 
+
+The model results use "Original Images and Manual Labels.zip" from the same page. Dataset by Yin, Akmal, Salmi and Björkstrand (Aalto University), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), https://doi.org/10.5281/zenodo.14996806
 
 # Results
 - **Dataset bias:** in the cropped powder-bed (PB) images, width, height and aspect ratio alone gave 100% test accuracy, because only the defect images were cropped.

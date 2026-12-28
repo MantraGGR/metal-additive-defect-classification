@@ -1,1 +1,9 @@
-pip install numpy pandas matplotlib scikit-learn pillow jupyter
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+jupyter
+torch
+torchvision
+python-dotenv
